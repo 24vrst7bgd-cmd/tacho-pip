@@ -1,0 +1,37 @@
+name: iPhone-App bauen
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: macos-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bauen (ohne Signatur)
+        run: |
+          set -o pipefail
+          xcodebuild -version
+          xcodebuild -project TachoPiP.xcodeproj -scheme TachoPiP -configuration Release \
+            -destination 'generic/platform=iOS' -derivedDataPath build CODE_SIGNING_ALLOWED=NO build | tee build.log
+      - name: IPA packen
+        run: |
+          mkdir Payload
+          cp -R build/Build/Products/Release-iphoneos/TachoPiP.app Payload/
+          zip -qr TachoPiP.ipa Payload
+          plutil -p Payload/TachoPiP.app/Info.plist
+          lipo -info Payload/TachoPiP.app/TachoPiP
+      - uses: actions/upload-artifact@v4
+        with:
+          name: TachoPiP
+          path: TachoPiP.ipa
+      - name: Als Download bereitstellen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view v1.0 >/dev/null 2>&1 || gh release create v1.0 --target "$GITHUB_SHA" \
+            --title "Tacho PiP 1.0" --notes "Unsignierte IPA für iPhones ab iOS 16. Muss vor der Installation signiert werden."
+          gh release upload v1.0 TachoPiP.ipa --clobber

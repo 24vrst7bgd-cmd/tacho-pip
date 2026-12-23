@@ -1,0 +1,37 @@
+// !$*UTF8*$!
+{
+archiveVersion = 1;
+classes = {};
+objectVersion = 56;
+objects = {
+0000000000000000000A000A = {isa = PBXBuildFile; fileRef = 0000000000000000000A001E;};
+0000000000000000000A001E = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TachoApp.swift; sourceTree = "<group>";};
+0000000000000000000A000B = {isa = PBXBuildFile; fileRef = 0000000000000000000A001F;};
+0000000000000000000A001F = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tacho.swift; sourceTree = "<group>";};
+0000000000000000000A000C = {isa = PBXBuildFile; fileRef = 0000000000000000000A0020;};
+0000000000000000000A0020 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeedFrame.swift; sourceTree = "<group>";};
+0000000000000000000A000D = {isa = PBXBuildFile; fileRef = 0000000000000000000A0021;};
+0000000000000000000A0021 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PiPController.swift; sourceTree = "<group>";};
+0000000000000000000A000E = {isa = PBXBuildFile; fileRef = 0000000000000000000A0022;};
+0000000000000000000A0022 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>";};
+0000000000000000000A0014 = {isa = PBXBuildFile; fileRef = 0000000000000000000A0028;};
+0000000000000000000A0028 = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>";};
+0000000000000000000A0029 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>";};
+0000000000000000000A002A = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TachoPiP.app; sourceTree = BUILT_PRODUCTS_DIR;};
+0000000000000000000A0032 = {isa = PBXGroup; children = (0000000000000000000A0033, 0000000000000000000A0034); sourceTree = "<group>";};
+0000000000000000000A0033 = {isa = PBXGroup; children = (0000000000000000000A001E, 0000000000000000000A001F, 0000000000000000000A0020, 0000000000000000000A0021, 0000000000000000000A0022, 0000000000000000000A0028, 0000000000000000000A0029); path = TachoPiP; sourceTree = "<group>";};
+0000000000000000000A0034 = {isa = PBXGroup; children = (0000000000000000000A002A); name = Products; sourceTree = "<group>";};
+0000000000000000000A003C = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (0000000000000000000A000A, 0000000000000000000A000B, 0000000000000000000A000C, 0000000000000000000A000D, 0000000000000000000A000E); runOnlyForDeploymentPostprocessing = 0;};
+0000000000000000000A003D = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+0000000000000000000A003E = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (0000000000000000000A0014); runOnlyForDeploymentPostprocessing = 0;};
+0000000000000000000A0046 = {isa = PBXNativeTarget; buildConfigurationList = 0000000000000000000A0050; buildPhases = (0000000000000000000A003C, 0000000000000000000A003D, 0000000000000000000A003E); buildRules = (); dependencies = (); name = TachoPiP; productName = TachoPiP; productReference = 0000000000000000000A002A; productType = "com.apple.product-type.application";};
+0000000000000000000A0047 = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1500;}; buildConfigurationList = 0000000000000000000A0051; compatibilityVersion = "Xcode 14.0"; developmentRegion = de; hasScannedForEncodings = 0; knownRegions = (de, Base); mainGroup = 0000000000000000000A0032; productRefGroup = 0000000000000000000A0034; projectDirPath = ""; projectRoot = ""; targets = (0000000000000000000A0046);};
+0000000000000000000A0052 = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = TachoPiP/Info.plist; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks"); MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = de.tachopip.karten; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = 1;}; name = Debug;};
+0000000000000000000A0053 = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = TachoPiP/Info.plist; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks"); MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = de.tachopip.karten; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = 1;}; name = Release;};
+0000000000000000000A0054 = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; IPHONEOS_DEPLOYMENT_TARGET = 16.0; SDKROOT = iphoneos; ONLY_ACTIVE_ARCH = YES; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; DEBUG_INFORMATION_FORMAT = dwarf; ENABLE_TESTABILITY = YES;}; name = Debug;};
+0000000000000000000A0055 = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; IPHONEOS_DEPLOYMENT_TARGET = 16.0; SDKROOT = iphoneos; SWIFT_COMPILATION_MODE = wholemodule; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; VALIDATE_PRODUCT = YES;}; name = Release;};
+0000000000000000000A0050 = {isa = XCConfigurationList; buildConfigurations = (0000000000000000000A0052, 0000000000000000000A0053); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+0000000000000000000A0051 = {isa = XCConfigurationList; buildConfigurations = (0000000000000000000A0054, 0000000000000000000A0055); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+};
+rootObject = 0000000000000000000A0047;
+}
